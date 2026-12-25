@@ -1,0 +1,230 @@
+{
+  "ts": "2026-12-25T21:14:10+00:00",
+  "status": "ok",
+  "venue": "hyperliquid",
+  "n_assets": 235,
+  "duration_s": 0.27,
+  "majors": [
+    {
+      "venue": "hyperliquid",
+      "coin": "BTC",
+      "funding_8h": 1.25e-05,
+      "funding_8h_pct": 0.00125,
+      "ann_pct": 1.37,
+      "mark": 49451.0,
+      "open_interest": 49696.48166
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "ETH",
+      "funding_8h": 1.25e-05,
+      "funding_8h_pct": 0.00125,
+      "ann_pct": 1.37,
+      "mark": 1573.9,
+      "open_interest": 656485.7262000004
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "SOL",
+      "funding_8h": -2.15675e-05,
+      "funding_8h_pct": -0.002157,
+      "ann_pct": -2.36,
+      "mark": 60.84,
+      "open_interest": 4858039.780000001
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "HYPE",
+      "funding_8h": 1.25e-05,
+      "funding_8h_pct": 0.00125,
+      "ann_pct": 1.37,
+      "mark": 69.605,
+      "open_interest": 18974038.480000023
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "XRP",
+      "funding_8h": -1.13183e-05,
+      "funding_8h_pct": -0.001132,
+      "ann_pct": -1.24,
+      "mark": 0.81155,
+      "open_interest": 88546650.0
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "DOGE",
+      "funding_8h": 1.25e-05,
+      "funding_8h_pct": 0.00125,
+      "ann_pct": 1.37,
+      "mark": 0.049735,
+      "open_interest": 349044702.0
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "BNB",
+      "funding_8h": 1.25e-05,
+      "funding_8h_pct": 0.00125,
+      "ann_pct": 1.37,
+      "mark": 464.86,
+      "open_interest": 45746.986
+    }
+  ],
+  "top_abs_ann": [
+    {
+      "venue": "hyperliquid",
+      "coin": "INIT",
+      "funding_8h": -0.0038051311,
+      "funding_8h_pct": -0.380513,
+      "ann_pct": -416.66,
+      "mark": 0.242259,
+      "open_interest": 7032490.0
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "SUPER",
+      "funding_8h": -0.0006199055,
+      "funding_8h_pct": -0.061991,
+      "ann_pct": -67.88,
+      "mark": 0.102055,
+      "open_interest": 5637100.0
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "RUNE",
+      "funding_8h": 0.0002104286,
+      "funding_8h_pct": 0.021043,
+      "ann_pct": 23.04,
+      "mark": 0.48542,
+      "open_interest": 4709760.4
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "WLFI",
+      "funding_8h": -0.0001626422,
+      "funding_8h_pct": -0.016264,
+      "ann_pct": -17.81,
+      "mark": 0.006625,
+      "open_interest": 807591588.0
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "ONDO",
+      "funding_8h": -6.74512e-05,
+      "funding_8h_pct": -0.006745,
+      "ann_pct": -7.39,
+      "mark": 0.15809,
+      "open_interest": 67449056.0
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "GALA",
+      "funding_8h": -5.13124e-05,
+      "funding_8h_pct": -0.005131,
+      "ann_pct": -5.62,
+      "mark": 0.000883,
+      "open_interest": 887765130.0
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "SAGA",
+      "funding_8h": 4.47506e-05,
+      "funding_8h_pct": 0.004475,
+      "ann_pct": 4.9,
+      "mark": 0.01073,
+      "open_interest": 128152232.0
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "NOT",
+      "funding_8h": -4.32792e-05,
+      "funding_8h_pct": -0.004328,
+      "ann_pct": -4.74,
+      "mark": 0.000284,
+      "open_interest": 1575419092.0
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "ALGO",
+      "funding_8h": -3.99523e-05,
+      "funding_8h_pct": -0.003995,
+      "ann_pct": -4.37,
+      "mark": 0.10789,
+      "open_interest": 41684020.0
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "TRUMP",
+      "funding_8h": -3.69446e-05,
+      "funding_8h_pct": -0.003694,
+      "ann_pct": -4.05,
+      "mark": 0.76349,
+      "open_interest": 11552447.6
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "BIO",
+      "funding_8h": 3.60015e-05,
+      "funding_8h_pct": 0.0036,
+      "ann_pct": 3.94,
+      "mark": 0.012844,
+      "open_interest": 41905344.0
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "APT",
+      "funding_8h": -3.23735e-05,
+      "funding_8h_pct": -0.003237,
+      "ann_pct": -3.54,
+      "mark": 0.3504,
+      "open_interest": 4795212.42
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "AERO",
+      "funding_8h": -3.16947e-05,
+      "funding_8h_pct": -0.003169,
+      "ann_pct": -3.47,
+      "mark": 0.41165,
+      "open_interest": 16409440.0
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "POPCAT",
+      "funding_8h": -2.83188e-05,
+      "funding_8h_pct": -0.002832,
+      "ann_pct": -3.1,
+      "mark": 0.023322,
+      "open_interest": 16960866.0
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "kPEPE",
+      "funding_8h": -2.60452e-05,
+      "funding_8h_pct": -0.002605,
+      "ann_pct": -2.85,
+      "mark": 0.00388,
+      "open_interest": 3943744914.0
+    }
+  ],
+  "outlier_count": 2,
+  "outliers": [
+    {
+      "venue": "hyperliquid",
+      "coin": "INIT",
+      "funding_8h": -0.0038051311,
+      "funding_8h_pct": -0.380513,
+      "ann_pct": -416.66,
+      "mark": 0.242259,
+      "open_interest": 7032490.0
+    },
+    {
+      "venue": "hyperliquid",
+      "coin": "SUPER",
+      "funding_8h": -0.0006199055,
+      "funding_8h_pct": -0.061991,
+      "ann_pct": -67.88,
+      "mark": 0.102055,
+      "open_interest": 5637100.0
+    }
+  ]
+}
